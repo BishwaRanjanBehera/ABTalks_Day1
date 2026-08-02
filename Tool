@@ -1,0 +1,18 @@
+Tool of the Day
+Claude Desktop App
+
+Official App
+
+Install Claude as a native desktop app on Mac, Windows, or Linux. It lives in your dock, opens faster than a browser tab, and supports global shortcuts.
+
+How to set up Claude on your desktop
+1
+Go to claude.ai/download in your browser.
+2
+Download the installer for your operating system (Mac / Windows / Linux).
+3
+Install it and sign in with the same account you use on claude.ai.
+4
+Pin Claude to your dock (Mac) or taskbar (Windows) so it’s one click away.
+5
+Open Claude → click “Projects” → create a new project named “60 Days of AI” to keep all your challenge chats together.
